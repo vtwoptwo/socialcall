@@ -196,8 +196,6 @@ footer p { margin: 0.3em 0; }
 .tagline { font-size: 22px; color: var(--grey); margin: -14px 0 26px; }
 .btn.pending { background: var(--accent-soft); color: var(--grey); }
 .phones { display: flex; justify-content: center; gap: 28px; flex-wrap: wrap; margin: 24px 0 0; }
-.phone { width: 260px; margin: 0; }
-.phone img { border-radius: 34px; border: 6px solid #1F2A24; }
 .phone figcaption { text-align: center; max-width: none; }
 .missing { color: var(--missing); font-weight: 700; }
 td.missing { color: var(--missing); }
@@ -218,6 +216,23 @@ img.logo { animation: wheel-in 1.2s cubic-bezier(0.2, 0.8, 0.2, 1) both, wheel-t
 .mosaic .tiles i { position: absolute; border-radius: 14%; will-change: transform; }
 .mosaic .logo-final { position: absolute; inset: 0; width: 100%; height: 100%; }
 .mosaic .logo-final.turning { animation: wheel-turn 24s linear infinite; }
-.phones { display: flex; gap: 28px; justify-content: center; flex-wrap: wrap; }
-.phones .phone { max-width: 240px; }
 @media (prefers-reduced-motion: reduce) { .mosaic .logo-final.turning { animation: none; } }
+
+/* Teaser: real screenshots in an iPhone frame (titanium rim, black bezel, Dynamic Island, side buttons, status bar). */
+.phones { gap: 32px 28px; }
+.phone { width: 214px; margin: 0; }
+.iphone { position: relative; padding: 3px; border-radius: 40px;
+  background: linear-gradient(135deg, #e4e1db 0%, #a19d97 22%, #d6d3cd 48%, #8f8b85 74%, #cfccc6 100%);
+  box-shadow: 0 22px 44px rgba(0, 0, 0, 0.18), 0 3px 8px rgba(0, 0, 0, 0.10); }
+.iphone .bezel { position: relative; background: #050505; border-radius: 37px; padding: 6px; box-shadow: inset 0 0 0 1px #222; }
+.iphone .screen { position: relative; border-radius: 31px; overflow: hidden; line-height: 0; background: #000; }
+.iphone .screen img { width: 100%; height: auto; display: block; border: 0; border-radius: 0; }
+.iphone .island { position: absolute; z-index: 3; left: 50%; top: 8px; transform: translateX(-50%); width: 31%; height: 18px; border-radius: 10px; background: #000; }
+.iphone .side { position: absolute; width: 3px; border-radius: 2px; background: linear-gradient(90deg, #8b8781, #d8d5cf, #8b8781); }
+.iphone .side.l { left: -2px; } .iphone .side.r { right: -2px; }
+.iphone .sb { position: absolute; z-index: 2; top: 0; left: 0; right: 0; height: 34px; display: flex; align-items: center; justify-content: space-between;
+  padding: 0 17px 0 25px; font: 600 12px/1 -apple-system, "SF Pro Text", "Helvetica Neue", sans-serif; color: #111; }
+.iphone .sb.light { color: #fff; }
+.iphone .sb span { display: flex; gap: 4px; align-items: center; }
+.iphone .sb svg { display: block; fill: currentColor; }
+.phone figcaption { margin-top: 18px; }
