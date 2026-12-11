@@ -35,13 +35,13 @@ The critique, and the design that follows from it, draw principally on three thi
 
 <table>
   <tr>
-    <td align="center" width="33%"><img src="site/static/images/thinker_foucault.jpg" width="220" alt="Pencil portrait of Michel Foucault"></td>
     <td align="center" width="33%"><img src="site/static/images/thinker_butler.jpg" width="220" alt="Pencil portrait of Judith Butler"></td>
+    <td align="center" width="33%"><img src="site/static/images/thinker_foucault.jpg" width="220" alt="Pencil portrait of Michel Foucault"></td>
     <td align="center" width="33%"><img src="site/static/images/thinker_franklin.jpg" width="220" alt="Pencil portrait of Ursula Franklin"></td>
   </tr>
   <tr>
-    <td valign="top"><b>Michel Foucault</b><br><sub><i>The Subject and Power</i> (1982); <i>The History of Sexuality</i>, Vol. 1 (1978)</sub><br><br>Power as an action upon the actions of free subjects. The essay reads period tracking as a mode of subjectivation in which people who menstruate come to survey themselves, and the taboo as silence in public alongside constant documentation in private.</td>
     <td valign="top"><b>Judith Butler</b><br><sub><i>Who's Afraid of Gender?</i> (2024); "Performative Acts and Gender Constitution" (1988)</sub><br><br>The political use of gender anxiety as a "phantasm", and the argument that change requires transforming the social conditions that produce individual acts rather than the acts themselves.</td>
+    <td valign="top"><b>Michel Foucault</b><br><sub><i>The Subject and Power</i> (1982); <i>The History of Sexuality</i>, Vol. 1 (1978)</sub><br><br>Power as an action upon the actions of free subjects. The essay reads period tracking as a mode of subjectivation in which people who menstruate come to survey themselves, and the taboo as silence in public alongside constant documentation in private.</td>
     <td valign="top"><b>Ursula Franklin</b><br><sub><i>The Real World of Technology</i> (1990)</sub><br><br>Technology as practice, "ways of doing something". The calendar method imposes a production model on a growth process, and prescriptive technologies become designs for compliance.</td>
   </tr>
 </table>
