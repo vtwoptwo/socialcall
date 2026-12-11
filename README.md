@@ -8,7 +8,7 @@ SocialCall is the counter-technology from my R175 (Countertechnologies) essay at
 Nothing about anyone's body is recorded: no cycle dates, symptoms or gender.
 
 **Demo video:** [site/static/videos/socialcall-demo.mp4](site/static/videos/socialcall-demo.mp4) (about two minutes, recorded on an iPhone).
-**Web app:** https://d2uzg6edkb2mst.cloudfront.net
+**Web app:** https://getsocialcall.app
 **Project page:** https://vtwoptwo.github.io/socialcall/
 
 ## Tested on
