@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SocialCall: Better public spaces, from the ground up</title>
+  <meta name="description" content="SocialCall is a counter-technology to period-tracking apps: anonymous reviews that show institutions what their buildings provide, and calls to the people around you for a pad, a tampon or a hand. For University of Cambridge members.">
+  <link rel="icon" href="static/images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="static/css/style.css?v=2">
+  <script src="static/js/main.js?v=2" defer></script>
+  <script src="static/js/mosaic.js?v=1" defer></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="container">
+    <a class="brand" href="#top"><img src="static/images/logo.svg" alt="">SocialCall</a>
+    <nav aria-label="Sections">
+      <a href="#abstract">Abstract</a>
+      <a href="#critique">Critique</a>
+      <a href="#design">Design</a>
+      <a href="#accounts">Accounts</a>
+      <a href="#stored">What is stored</a>
+      <a href="#decisions">Decisions</a>
+      <a href="#icon">Icon</a>
+      <a href="#run">Run it</a>
+      <a href="#bibtex">BibTeX</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Title block -->
+  <section class="hero">
+    <div class="container">
+      <div class="mosaic" id="mosaic" role="img" aria-label="The SocialCall wheel, laid tile by tile as a mosaic">
+        <img class="logo-final" src="static/images/logo.svg" alt="">
+      </div>
+      <h1><span class="name">SocialCall</span>: A Counter-Technology to Period-Tracking Apps</h1>
+      <p class="tagline">Better public spaces, from the ground up.</p>
+      <div class="authors"><span>Vera Prohaska</span></div>
+      <div class="affil">University of Cambridge</div>
+      <div class="venue">Countertechnologies (R175) project, 2026</div>
+      <div class="buttons">
+        <!-- TODO: link the essay PDF once it is final. -->
+        <span class="btn pending" aria-disabled="true">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6M9 16h6"/></svg>Essay
+        </span>
+        <a class="btn" href="https://github.com/vtwoptwo/socialcall" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5m8-10 5 5-5 5"/></svg>Code
+        </a>
+        <a class="btn" href="https://d2uzg6edkb2mst.cloudfront.net" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H4zM8 20h8M12 16v4"/></svg>Web app
+        </a>
+        <a class="btn" href="#video">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 5 11 7-11 7z"/></svg>Video
+        </a>
+        <a class="btn" href="#run">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17l6-6-6-6M12 19h8"/></svg>Run it
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Teaser -->
+  <section class="teaser">
+    <div class="container">
+      <div class="phones">
+        <figure class="phone">
+          <img src="static/images/screen_welcome.png" width="487" height="907" alt="SocialCall welcome screen: the green wheel logo, the word socialcall, the line 'Better public spaces, from the ground up.', and a photo of a Cambridge hockey match.">
+          <figcaption>Welcome. Cambridge photos cross-fade behind the logo.</figcaption>
+        </figure>
+        <figure class="phone">
+          <img src="static/images/screen_home.png" width="487" height="907" alt="SocialCall home screen: a card showing how many places nearby have products over a photo of students by the Bridge of Sighs, and a review of the William Gates Building.">
+          <figcaption>Home. Buildings near you and what reviewers found.</figcaption>
+        </figure>
+        <figure class="phone">
+          <img src="static/images/screen_place.png" width="487" height="907" alt="SocialCall page for the William Gates Building: products here, run by the Department of Computer Science and Technology, with pads, tampons, a bin and door locks all found.">
+          <figcaption>A building's page: what was found and who runs it.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Demo video -->
+  <section id="video" class="teaser">
+    <div class="container">
+      <video controls playsinline preload="metadata" poster="static/images/demo_poster.jpg" style="width:100%;border-radius:16px;display:block">
+        <source src="static/videos/socialcall-demo.mp4" type="video/mp4">
+      </video>
+    </div>
+  </section>
+
+  <!-- Abstract -->
+  <section id="abstract" class="abstract">
+    <div class="narrow">
+      <h2>Abstract</h2>
+      <!-- TODO: replace with the essay's final abstract. -->
+      <p>Period-tracking apps present themselves as a convenient and even necessary tool for self-knowledge. The essay argues that they sustain a historically rooted power relation in which people who menstruate are made privately responsible for being prepared, while menstruation stays a private matter. <strong>SocialCall</strong> is the counter-technology that follows from that critique. Instead of asking individuals to plan around their cycle, it raises awareness of public infrastructure from the ground up. Anonymous reviews show the institutions that run university buildings, libraries and sports grounds what their toilets provide and what is missing, and a call lets people ask their friends, then others nearby, for what they need. It stores no health data, and nothing anyone posts is linked to their account.</p>
+    </div>
+  </section>
+
+  <!-- Critique -->
+  <section id="critique">
+    <div class="container">
+      <p class="sec-num">1</p>
+      <h2>What the tracking apps ask for</h2>
+      <p class="lead">An exploratory analysis of eight period apps, six commercial and two non-commercial (Euki and drip.), went through each as the same invented user and recorded 321 screens. SocialCall was designed against what that analysis found.</p>
+
+      <div class="stats">
+        <div class="stat">
+          <div class="num">35 <span class="vs">vs.</span> 0</div>
+          <div class="what">Personal questions at sign-up</div>
+          <div class="sub">Flo, the most of the eight apps, against SocialCall, which asks only for a Cambridge email and a password</div>
+        </div>
+        <div class="stat">
+          <div class="num">5 of 6</div>
+          <div class="what">Commercial apps with a paywall</div>
+          <div class="sub">before the home screen; neither non-commercial app showed a price</div>
+        </div>
+        <div class="stat">
+          <div class="num">11.5% <span class="vs">vs.</span> 0%</div>
+          <div class="what">Screens invoking medical authority</div>
+          <div class="sub">commercial apps against Euki and drip.</div>
+        </div>
+      </div>
+      <p class="note">Screens were tagged with keyword rules; the two non-commercial apps contribute only 25 screens, so these are patterns rather than proof. The full analysis is in the essay's appendix.</p>
+    </div>
+  </section>
+
+  <!-- Design -->
+  <section id="design">
+    <div class="container">
+      <p class="sec-num">2</p>
+      <h2>Two parts: reviews and the call</h2>
+      <p class="lead">Tracking puts the work of being prepared on each individual. SocialCall makes the state of public infrastructure visible to the institutions responsible for it, and lets people help each other in the meantime.</p>
+
+      <div class="two-col routes">
+        <div class="route">
+          <p class="kicker">Infrastructure</p>
+          <h3>Anonymous reviews, bottom up</h3>
+          <ol class="steps">
+            <li>Find a building on the map. Institutions never sign up; SocialCall keeps its own page for each building.</li>
+            <li>Say what you found: pads, tampons, a bin in the cubicle, a door that locks. Found or missing, and an optional note.</li>
+            <li>The page shows the latest state of each item, how many reviews in a row agree, and who runs the building.</li>
+            <li>Below it, an open thread: thank the building, add detail, or, if you run it, say what changed. Posts are anonymous and unverified, so only new reviews can turn a building green.</li>
+          </ol>
+          <p class="note">Praise matters as much as complaint, because it tells an institution what to keep doing. Reviews are addressed to whoever runs the building, never to staff on shift. There are no stars and no score. Posting to Google Maps is an optional link from the user's own Google account, because Google only accepts reviews of a person's own experience, under their own name.</p>
+          <p class="note">SocialCall also works with the maps that already exist instead of competing with them. OpenStreetMap has an approved tag, <code>toilets:menstrual_products</code>, that records whether free products are available to everyone using a toilet, only to some, or to no one, and the MapComplete editor asks that question at each toilet. After a review, SocialCall offers to open MapComplete at the same spot, so the finding can be added to the open map too. Most of these maps are kept up from the top down and show where products are. SocialCall adds where they are missing, as a public request the place can see and answer.</p>
+        </div>
+        <div class="route">
+          <p class="kicker">Mutual aid</p>
+          <h3>The call</h3>
+          <ol class="steps">
+            <li>Ask for a pad, a tampon, a painkiller, tissues, chocolate, gum or a hand, and add a rough "where".</li>
+            <li>Your circle hears it first, with your first name. After two minutes, people nearby see it too, without your name.</li>
+            <li>The first person to answer gets it; everyone else sees "Someone's on it". You both get a three-digit handoff number and a few set messages, but no chat.</li>
+            <li>The call ends when you're sorted, when you close the app, or after 30 minutes. It is never stored.</li>
+          </ol>
+          <p class="note">Painkillers can only be asked of your own circle. Everyday items are in the list on purpose: a call for a pad looks the same as a call for gum, so a call never reveals who menstruates. Helpers are told to meet at an entrance or a corridor, never inside a toilet. Nothing is paid or scored.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Accounts -->
+  <section id="accounts">
+    <div class="container">
+      <p class="sec-num">3</p>
+      <h2>Cambridge accounts only</h2>
+      <p class="lead">Anyone can browse. Reviewing, posting in a thread and sending or answering calls need a verified University of Cambridge account.</p>
+      <ul class="dots">
+        <li><strong>Who:</strong> only <code>@cam.ac.uk</code> addresses, including department and college addresses such as <code>@cl.cam.ac.uk</code>. The database refuses any other sign-up, not just the app.</li>
+        <li><strong>Verified:</strong> a link is sent to the address. Until it is opened, the account cannot post, flag or join a call.</li>
+        <li><strong>Why:</strong> only to stop spam and fake calls. No review, post or call is linked to the account that made it.</li>
+        <li><strong>Leaving:</strong> "Delete my account" removes the email and password. Reviews and posts stay, because they were never linked.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- What is stored -->
+  <section id="stored">
+    <div class="container">
+      <p class="sec-num">4</p>
+      <h2>What is stored</h2>
+      <p class="lead">The data lives in a Supabase database with row-level security. No table has a column for the person who wrote a review or a post.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th scope="col">Where</th><th scope="col" class="left">What</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">places</th><th scope="row">Name, type, address, coordinates, who runs it</th></tr>
+            <tr><th scope="row">reviews</th><th scope="row">Building, item, found or missing, optional note, day (never the time)</th></tr>
+            <tr><th scope="row">replies</th><th scope="row">The building's thread: text, day, flag count</th></tr>
+            <tr><th scope="row">reply_flags</th><th scope="row">Which account flagged which post, so each account flags once</th></tr>
+            <tr><th scope="row">Supabase Auth</th><th scope="row">Cambridge email, password hash, first name, circle code</th></tr>
+            <tr><th scope="row">Realtime only</th><th scope="row">Calls: held while the caller's app is open, 30 minutes at most, never written down</th></tr>
+            <tr class="ours"><th scope="row">The phone only</th><th scope="row">Friends' names, and a secret per post so you can delete your own</th></tr>
+          </tbody>
+          <tbody>
+            <tr class="group"><th colspan="2" scope="colgroup">Not stored anywhere</th></tr>
+            <tr><th scope="row" class="missing">No column</th><th scope="row">Cycle dates, symptoms, gender, location history, scores, or the author of any review or post</th></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">Location is read on the phone to sort buildings by distance and to find people nearby for a call. It is never sent with a review. The hosting provider's own logs may still record which account made a request; SocialCall's tables do not.</p>
+    </div>
+  </section>
+
+  <!-- Decisions -->
+  <section id="decisions">
+    <div class="container">
+      <p class="sec-num">5</p>
+      <h2>Decisions, and what still goes wrong</h2>
+      <p class="lead">Every scenario was checked against the essay's commitments. The full list is in <a href="https://github.com/vtwoptwo/socialcall/blob/main/docs/scenarios.md">docs/scenarios.md</a>; the main ones:</p>
+      <div class="two-col">
+        <ul class="dots">
+          <li><strong>A stranger answers a call:</strong> they see the item, the building and your "where", never your name. A handoff number replaces names.</li>
+          <li><strong>Two people answer:</strong> the first one gets it; the other is told they don't need to go.</li>
+          <li><strong>A fake "we restocked" post:</strong> thread posts never change a building's state, only reviews do.</li>
+          <li><strong>Photos in toilets:</strong> there is no photo upload anywhere.</li>
+        </ul>
+        <ul class="dots">
+          <li><strong>Calls only reach people with the app open.</strong> Background calls would need stored device tokens, a lasting record of who uses the app.</li>
+          <li><strong>One review can turn a building orange.</strong> The page shows how many reviews agree, but reviews can't be flagged yet.</li>
+          <li><strong>Helpers are not vetted.</strong> A Cambridge account narrows who can answer; it doesn't verify intent.</li>
+          <li><strong>Small buildings weaken anonymity.</strong> Reviews store the day, never the time, but a note can still identify someone.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Icon -->
+  <section id="icon">
+    <div class="container">
+      <p class="sec-num">6</p>
+      <h2>An icon for period products</h2>
+      <p class="lead">The wheel comes from a Roman floor mosaic at the Villa Romana del Casale in Sicily, read as women doing sport rather than as the history that gives the period its negative connotations. On a map it marks what a building provides.</p>
+      <figure>
+        <img src="static/images/wheel_icons.png" loading="lazy" alt="Sheet of wheel icons: a six-petal wheel in a ring, as a filled green marker for products here and an outlined orange marker for something missing, at several map sizes and placed on a sample map.">
+        <figcaption><b>The wheel icon.</b> Filled green: products here. Outlined orange: something missing. The two differ in shape as well as colour.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Run it -->
+  <section id="run">
+    <div class="container">
+      <p class="sec-num">7</p>
+      <h2>Run it</h2>
+      <p class="lead">An Expo (React Native) app on a Supabase project: Postgres with row-level security, email accounts and Realtime for calls.</p>
+      <div class="two-col">
+        <div>
+<pre class="prompt cmd"># database: apply the migrations in order
+supabase db query --linked -f supabase/migrations/&lt;file&gt;.sql
+
+# app: add the project URL and publishable key
+cd app &amp;&amp; cp .env.example .env
+npm install
+npx expo start                    # scan with Expo Go
+npx expo run:ios --device         # or build to an iPhone</pre>
+        </div>
+        <ul class="dots">
+          <li><strong>App:</strong> Expo SDK 58 with Expo Router. Tested only on iOS (Xcode 27.2, iPhone 18 Pro Max); it also runs in the browser with <code>npx expo start --web</code>.</li>
+          <li><strong>Database:</strong> five migrations: tables and policies, threads and moderation, the Cambridge-only rule, user-added places and photos, and free-text items.</li>
+          <li><strong>Email:</strong> confirmation is required; the SocialCall email template is in <code>supabase/templates/</code>.</li>
+          <li><strong>Places search:</strong> the app's own list of buildings; Google Places search is optional and read-only.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- BibTeX -->
+  <section id="bibtex">
+    <div class="narrow">
+      <div class="bib-head">
+        <h2>BibTeX</h2>
+        <button class="copy" id="copy-bibtex" type="button">Copy</button>
+      </div>
+<pre class="bibtex" id="bibtex-text">@misc{socialcall2026,
+  title  = {SocialCall: A Counter-Technology to Period-Tracking Apps},
+  author = {Prohaska, Vera},
+  year   = {2026},
+  note   = {Countertechnologies (R175) project, University of Cambridge}
+}</pre>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <!-- TODO: add credits and licences for the Cambridge photos once checked, and a code licence if wanted. -->
+    <p>Arimo is licensed under the SIL Open Font License. Reviews in the demo are sample data, not real reports.</p>
+    <p>University of Cambridge &middot; Countertechnologies (R175), 2026</p>
+  </div>
+</footer>
+
+</body>
+</html>

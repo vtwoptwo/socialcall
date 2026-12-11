@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SocialCall: email confirmed</title>
+  <link rel="icon" href="static/images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="static/css/style.css?v=2">
+  <style>
+    .done { min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 32px; }
+    .done img { width: 88px; height: 88px; }
+    .done h1 { font-weight: 400; margin: 24px 0 8px; }
+    .done p { max-width: 420px; color: #4A564E; }
+    .done .err { display: none; color: #B5400B; }
+  </style>
+</head>
+<body>
+  <main class="done">
+    <img class="logo" src="static/images/logo.svg" alt="SocialCall wheel logo">
+    <h1 id="title">Your Cambridge email is confirmed.</h1>
+    <p id="msg">Go back to SocialCall and sign in. You can now review buildings, post in their threads and call your circle.</p>
+    <p class="err" id="err"></p>
+  </main>
+  <script>
+    // Supabase sends the user here after the link. Errors come back in the URL fragment.
+    const q = new URLSearchParams(location.hash.slice(1) || location.search.slice(1));
+    if (q.get('error')) {
+      document.getElementById('title').textContent = 'That link did not work.';
+      document.getElementById('msg').textContent = 'It may have expired or been used already. Open SocialCall, sign in, and tap "Send the confirmation link again".';
+      const e = document.getElementById('err');
+      e.textContent = q.get('error_description') || q.get('error');
+      e.style.display = 'block';
+    }
+  </script>
+</body>
+</html>
