@@ -281,12 +281,22 @@
       <h2>Dataset: eight period-tracking apps</h2>
       <p class="lead">The critique rests on an exploratory analysis of eight period-tracking apps: six commercial (Flo, Clover, Clue, Lively, Stardust and Period Tracker by GP Apps) and two non-commercial baselines (Euki and drip.). Each app was installed afresh and taken through onboarding and its main tabs with the same invented user, declining every permission and offer.</p>
       <ul>
-        <li><b>321 screens</b> (235 onboarding, 77 in-app, 9 App Store), each with a screenshot and its verbatim text, recorded 23&ndash;26 November 2026.</li>
+        <li><b>321 screens</b> (235 onboarding, 77 in-app, 9 App Store), each with a screenshot and its verbatim text, recorded through iPhone Mirroring on 23&ndash;24 November 2026.</li>
         <li><b>Coding:</b> each screen is coded for persuasive themes (fear, reassurance, productivity, social proof, medical authority, sex, monetisation, secrecy and privacy, body and appearance) and for the categories of data requested. The rules are keyword-based and documented in the codebook; a 15% sample is provided for a second coder.</li>
-        <li><b>Also included:</b> App Store privacy labels, per-app summaries, Fisher's exact tests comparing commercial and non-commercial apps, a colour analysis, the figures and the analysis scripts.</li>
+        <li><b>Analysis:</b> an executed notebook takes the raw transcription to every number in the essay: descriptive statistics, proportions with 95% Wilson intervals, Fisher's exact tests with Holm correction, and a colour analysis of the screenshots. App Store privacy labels are included.</li>
         <li><b>Privacy:</b> the persona is invented, and the one screen showing personal contacts has them blacked out.</li>
       </ul>
-      <p><a class="btn" href="https://github.com/vtwoptwo/socialcall/tree/main/dataset">Browse the dataset</a> &nbsp; <a href="https://github.com/vtwoptwo/socialcall/blob/main/dataset/period_apps_screens_coded.csv">Coded screens (CSV)</a> &middot; <a href="https://github.com/vtwoptwo/socialcall/blob/main/dataset/codebook.md">Codebook</a></p>
+      <div class="stats">
+        <div class="stat"><span class="num">101</span><span class="lbl">onboarding questions before the first home screen. Flo alone asked 35; Euki asked 1 and drip. none.</span></div>
+        <div class="stat"><span class="num">16%</span><span class="lbl">of onboarding questions ask about sex or a partner, the third most common topic after the cycle and symptoms.</span></div>
+        <div class="stat"><span class="num">0 / 25</span><span class="lbl">non-commercial screens use fear language, appeals to clinicians or prices, against 11%, 10% and 14% of 287 commercial screens.</span></div>
+        <div class="stat"><span class="num">12</span><span class="lbl">onboarding questions are worded identically in two apps; nine of them are shared by Flo and Clover.</span></div>
+      </div>
+      <figure class="eda-fig">
+        <img src="static/images/eda_four_aspects.png" loading="lazy" alt="Four panels with 95% confidence intervals: share of each app's screens appealing to clinicians, the topics of the 101 onboarding questions, share of screens using fear language, and share of screens using productivity language. Commercial apps are shown in dark red and the two non-commercial apps in grey.">
+        <figcaption><b>Four aspects of the analysis.</b> (a) Appeals to clinicians, (c) fear language and (d) productivity language as shares of each app's screens, with pooled commercial and non-commercial rows; (b) topics of the 101 onboarding questions. Bars are 95% Wilson intervals. The non-commercial baseline has only 25 screens, and after Holm correction none of the group differences is statistically significant (adjusted p = 0.45): the figures show where features are present or absent, not effect sizes.</figcaption>
+      </figure>
+      <p><a class="btn" href="https://github.com/vtwoptwo/socialcall/tree/main/dataset">Browse the dataset</a> &nbsp; <a href="https://github.com/vtwoptwo/socialcall/blob/main/dataset/period_apps_EDA.ipynb">Analysis notebook</a> &middot; <a href="https://github.com/vtwoptwo/socialcall/blob/main/dataset/data/coded/period_apps_screens_coded.csv">Coded screens (CSV)</a> &middot; <a href="https://github.com/vtwoptwo/socialcall/blob/main/dataset/codebook.md">Codebook</a></p>
     </div>
   </section>
 

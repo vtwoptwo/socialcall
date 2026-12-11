@@ -257,3 +257,13 @@ img.logo { animation: wheel-in 1.2s cubic-bezier(0.2, 0.8, 0.2, 1) both, wheel-t
 .proposal li { margin-bottom: 4px; }
 .proposal .status { color: var(--grey); font-size: 0.9em; margin: 14px 0 0; }
 @media (max-width: 860px) { .icon-head { grid-template-columns: 1fr; } }
+
+/* Dataset: headline statistics */
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin: 28px 0 24px; }
+.stat { background: var(--accent-soft); border-radius: 14px; padding: 18px 18px 16px; }
+.stat .num { display: block; font-size: 34px; font-weight: 700; line-height: 1.1; color: var(--accent); margin-bottom: 8px; }
+.stat .lbl { display: block; font-size: 14px; line-height: 1.45; color: var(--ink, #1d1f21); }
+.eda-fig { margin: 8px 0 24px; }
+.eda-fig img { width: 100%; max-width: 900px; display: block; margin: 0 auto; }
+@media (max-width: 860px) { .stats { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 480px) { .stats { grid-template-columns: 1fr; } }

@@ -136,22 +136,32 @@ Google Maps records amenities such as wheelchair access and gender-neutral toile
 
 ## 6. Dataset: eight period-tracking apps
 
-The critique rests on an exploratory analysis of eight period-tracking apps: six commercial (Flo, Clover, Clue, Lively, Stardust and Period Tracker by GP Apps) and two non-commercial baselines (Euki and drip.). Each app was installed afresh and taken through onboarding and its main tabs with the same invented user, declining every permission and offer. The data is in [`dataset/`](dataset/).
+The critique rests on an exploratory analysis of eight period-tracking apps: six commercial (Flo, Clover, Clue, Lively, Stardust and Period Tracker by GP Apps) and two non-commercial baselines (Euki and drip.). Each app was installed afresh and taken through onboarding and its main tabs with the same invented user, declining every permission and offer. The data and analysis are in [`dataset/`](dataset/).
 
-- **321 screens** (235 onboarding, 77 in-app, 9 App Store), each with a screenshot in `dataset/screens/` and its verbatim text, recorded 23–26 November 2026.
-- **Coding:** each screen is coded for persuasive themes (fear, reassurance, productivity, social proof, medical authority, sex, monetisation, secrecy and privacy, body and appearance) and for the categories of data requested. The rules are keyword-based and documented in [`codebook.md`](dataset/codebook.md); `reliability_sample.csv` is a 15% sample for a second coder.
-- **Also included:** App Store privacy labels, per-app summaries, Fisher's exact tests comparing commercial and non-commercial apps (`results.json`), a colour analysis, the figures and the analysis scripts (`python3 scripts/code_and_analyse.py`, run from `dataset/`).
-- **Privacy:** the persona is invented, and the one screen showing personal contacts has them blacked out.
-
-| File | Contents |
+| | |
 | --- | --- |
-| `period_apps_screens_coded.csv` | One row per screen: app, phase, verbatim text, question and options, theme and data-category codes |
-| `period_apps_screens_raw.csv`, `screens.jsonl` | The uncoded log the coded file was built from |
-| `codebook.md` | Protocol, persona, coverage, code definitions, colour method and limitations |
-| `app_summary.csv`, `store_privacy_labels.csv` | One row per app; Apple privacy labels |
-| `results.json`, `subjectivation_stats.csv` | Statistics reported in the essay |
-| `screens/` | 321 screenshots, `<app>_<index>.jpg` |
-| `fig*.png`, `figures_red/` | Figures |
+| **101** | onboarding questions before the first home screen. Flo alone asked 35; Euki asked 1 and drip. none. |
+| **16%** | of onboarding questions ask about sex or a partner, the third most common topic after the cycle and symptoms. |
+| **0 / 25** | non-commercial screens use fear language, appeals to clinicians or prices, against 11%, 10% and 14% of 287 commercial screens. |
+| **12** | onboarding questions are worded identically in two apps; nine of them are shared by Flo and Clover. |
+
+<p align="center">
+  <img src="site/static/images/eda_four_aspects.png" width="820" alt="Four panels with 95% confidence intervals: appeals to clinicians, topics of the onboarding questions, fear language and productivity language, by app.">
+</p>
+
+<p align="center"><sub><b>Four aspects of the analysis.</b> (a) Appeals to clinicians, (c) fear language and (d) productivity language by app, with pooled commercial and non-commercial rows; (b) topics of the 101 onboarding questions. Bars are 95% Wilson intervals. The non-commercial baseline has only 25 screens, and after Holm correction none of the group differences is statistically significant (adjusted p = 0.45): the figure shows where features are present or absent, not effect sizes.</sub></p>
+
+- **321 screens** (235 onboarding, 77 in-app, 9 App Store), recorded through iPhone Mirroring on 23–24 November 2026, each with a screenshot and its verbatim text.
+- **Analysis:** [`period_apps_EDA.ipynb`](dataset/period_apps_EDA.ipynb), already executed, codes the raw transcription with the keyword rules in [`codebook.md`](dataset/codebook.md) and produces every number in the essay: descriptive statistics, proportions with 95% Wilson intervals, Fisher's exact tests with Holm correction, and a colour analysis of the screenshots. It needs Python 3 with pandas, numpy, scipy, statsmodels, matplotlib and pillow.
+- **Privacy:** the persona is invented, and the one screen showing personal contacts (`clue_101.jpg`) has them blacked out.
+
+| Path | Contents |
+| --- | --- |
+| `data/raw/` | The transcription (`.jsonl` and `.csv`) and App Store privacy labels |
+| `data/coded/` | The coded screens and per-screen colours written by the notebook, plus summaries from the first analysis and a 15% sample for a second coder |
+| `screenshots/` | 321 screenshots, `<app>_<index>.jpg` |
+| `figures/` | The notebook's figures and the essay's earlier figures |
+| `scripts/` | The first analysis's standalone scripts, kept for reference |
 
 ## 7. Running the project
 
