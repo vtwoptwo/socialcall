@@ -1,0 +1,56 @@
+{
+ "screens_analysed": 312,
+ "screens_with_colour": 227,
+ "dominant_pink_red_purple": {
+  "commercial": [
+   140,
+   205
+  ],
+  "non_commercial": [
+   14,
+   22
+  ],
+  "fisher_p": 0.6387937009971398,
+  "odds_ratio": 1.2307692307692308
+ },
+ "pink_red_purple_share_of_colour_mean": {
+  "commercial": 66.4,
+  "non_commercial": 70.6,
+  "mannwhitney_p": 0.6300025649743694
+ },
+ "dark_screens_pct": {
+  "commercial": 4.5,
+  "non-commercial": 0.0
+ },
+ "commercial_colour_intensity_by_code": {
+  "monetisation": {
+   "median_pct_with": 9.6,
+   "median_pct_without": 6.3,
+   "n_with": 41,
+   "mannwhitney_p": 0.03268822854365378
+  },
+  "reassurance": {
+   "median_pct_with": 9.7,
+   "median_pct_without": 5.8,
+   "n_with": 45,
+   "mannwhitney_p": 0.00044750679270174357
+  },
+  "fear_anxiety": {
+   "median_pct_with": 8.3,
+   "median_pct_without": 6.7,
+   "n_with": 31,
+   "mannwhitney_p": 0.9533904541235146
+  }
+ },
+ "commercial_mean_colour_pct_by_screen_group": {
+  "Consent / permission / account": 12.8,
+  "Engagement / social": 6.8,
+  "Home": 18.6,
+  "Info / pitch": 13.5,
+  "Loading / 'analysing'": 8.0,
+  "Monetisation": 26.5,
+  "Question": 8.6,
+  "Settings / privacy": 7.8,
+  "Tracking tools": 0.1
+ }
+}

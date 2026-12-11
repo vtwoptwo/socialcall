@@ -16,7 +16,8 @@
   <a href="https://getsocialcall.app"><b>Web app</b></a> &nbsp;·&nbsp;
   <a href="https://vtwoptwo.github.io/socialcall/"><b>Project page</b></a> &nbsp;·&nbsp;
   <a href="site/static/videos/socialcall-demo.mp4"><b>Video</b></a> &nbsp;·&nbsp;
-  <a href="#6-running-the-project"><b>Run it</b></a>
+  <a href="dataset/"><b>Dataset</b></a> &nbsp;·&nbsp;
+  <a href="#7-running-the-project"><b>Run it</b></a>
 </p>
 
 <p align="center">
@@ -133,7 +134,26 @@ Google Maps records amenities such as wheelchair access and gender-neutral toile
 >
 > **Privacy.** The attribute describes a place, never a user.
 
-## 6. Running the project
+## 6. Dataset: eight period-tracking apps
+
+The critique rests on an exploratory analysis of eight period-tracking apps: six commercial (Flo, Clover, Clue, Lively, Stardust and Period Tracker by GP Apps) and two non-commercial baselines (Euki and drip.). Each app was installed afresh and taken through onboarding and its main tabs with the same invented user, declining every permission and offer. The data is in [`dataset/`](dataset/).
+
+- **321 screens** (235 onboarding, 77 in-app, 9 App Store), each with a screenshot in `dataset/screens/` and its verbatim text, recorded 23–26 November 2026.
+- **Coding:** each screen is coded for persuasive themes (fear, reassurance, productivity, social proof, medical authority, sex, monetisation, secrecy and privacy, body and appearance) and for the categories of data requested. The rules are keyword-based and documented in [`codebook.md`](dataset/codebook.md); `reliability_sample.csv` is a 15% sample for a second coder.
+- **Also included:** App Store privacy labels, per-app summaries, Fisher's exact tests comparing commercial and non-commercial apps (`results.json`), a colour analysis, the figures and the analysis scripts (`python3 scripts/code_and_analyse.py`, run from `dataset/`).
+- **Privacy:** the persona is invented, and the one screen showing personal contacts has them blacked out.
+
+| File | Contents |
+| --- | --- |
+| `period_apps_screens_coded.csv` | One row per screen: app, phase, verbatim text, question and options, theme and data-category codes |
+| `period_apps_screens_raw.csv`, `screens.jsonl` | The uncoded log the coded file was built from |
+| `codebook.md` | Protocol, persona, coverage, code definitions, colour method and limitations |
+| `app_summary.csv`, `store_privacy_labels.csv` | One row per app; Apple privacy labels |
+| `results.json`, `subjectivation_stats.csv` | Statistics reported in the essay |
+| `screens/` | 321 screenshots, `<app>_<index>.jpg` |
+| `fig*.png`, `figures_red/` | Figures |
+
+## 7. Running the project
 
 SocialCall is an Expo (React Native) application backed by Supabase: Postgres with row-level security, email authentication, and Realtime channels for calls.
 

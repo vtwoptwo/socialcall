@@ -1,0 +1,43 @@
+measure,unit,group,k,n,share,ci95_low,ci95_high
+medical_authority,Flo,commercial,11,109,0.101,0.057,0.172
+medical_authority,Clover,commercial,13,86,0.151,0.091,0.242
+medical_authority,Lively,commercial,5,37,0.135,0.059,0.28
+medical_authority,Clue,commercial,1,21,0.048,0.008,0.227
+medical_authority,Stardust,commercial,0,20,0.0,0.0,0.161
+medical_authority,Period Tracker,commercial,0,14,0.0,0.0,0.215
+medical_authority,Euki,non-commercial,0,17,0.0,0.0,0.184
+medical_authority,drip.,non-commercial,0,8,0.0,0.0,0.324
+medical_authority,pooled,commercial,30,287,0.105,0.074,0.145
+medical_authority,pooled,non-commercial,0,25,0.0,0.0,0.133
+fear_anxiety,Flo,commercial,13,109,0.119,0.071,0.193
+fear_anxiety,Clover,commercial,12,86,0.14,0.082,0.228
+fear_anxiety,Lively,commercial,3,37,0.081,0.028,0.213
+fear_anxiety,Clue,commercial,2,21,0.095,0.027,0.289
+fear_anxiety,Stardust,commercial,1,20,0.05,0.009,0.236
+fear_anxiety,Period Tracker,commercial,0,14,0.0,0.0,0.215
+fear_anxiety,Euki,non-commercial,0,17,0.0,0.0,0.184
+fear_anxiety,drip.,non-commercial,0,8,0.0,0.0,0.324
+fear_anxiety,pooled,commercial,31,287,0.108,0.077,0.149
+fear_anxiety,pooled,non-commercial,0,25,0.0,0.0,0.133
+productivity_optimisation,Flo,commercial,26,109,0.239,0.168,0.327
+productivity_optimisation,Clover,commercial,11,86,0.128,0.073,0.215
+productivity_optimisation,Lively,commercial,11,37,0.297,0.175,0.458
+productivity_optimisation,Clue,commercial,2,21,0.095,0.027,0.289
+productivity_optimisation,Stardust,commercial,1,20,0.05,0.009,0.236
+productivity_optimisation,Period Tracker,commercial,0,14,0.0,0.0,0.215
+productivity_optimisation,Euki,non-commercial,2,17,0.118,0.033,0.343
+productivity_optimisation,drip.,non-commercial,0,8,0.0,0.0,0.324
+productivity_optimisation,pooled,commercial,51,287,0.178,0.138,0.226
+productivity_optimisation,pooled,non-commercial,2,25,0.08,0.022,0.25
+question_topic,Cycle / period,onboarding questions,63,101,0.624,0.526,0.712
+question_topic,Symptoms / conditions,onboarding questions,20,101,0.198,0.132,0.286
+question_topic,Sex / partner,onboarding questions,16,101,0.158,0.1,0.242
+question_topic,Activity / fitness,onboarding questions,10,101,0.099,0.055,0.173
+question_topic,Mood / mental health,onboarding questions,7,101,0.069,0.034,0.136
+question_topic,Contraception,onboarding questions,6,101,0.059,0.028,0.124
+question_topic,Diet,onboarding questions,6,101,0.059,0.028,0.124
+question_topic,Weight / height,onboarding questions,5,101,0.05,0.021,0.111
+question_topic,Marketing source,onboarding questions,4,101,0.04,0.016,0.097
+question_topic,Sleep,onboarding questions,4,101,0.04,0.016,0.097
+question_topic,Age,onboarding questions,3,101,0.03,0.01,0.084
+question_topic,Skin / appearance,onboarding questions,2,101,0.02,0.005,0.069

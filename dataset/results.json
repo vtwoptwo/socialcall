@@ -1,0 +1,260 @@
+{
+  "fear_reassurance_2x2": {
+    "both": 5,
+    "fear_only": 26,
+    "reassurance_only": 44,
+    "neither": 237,
+    "p_reassurance_given_fear": 0.16129032258064516,
+    "p_reassurance_given_no_fear": 0.15658362989323843,
+    "odds_ratio": 1.0358391608391608,
+    "fisher_p": 1.0
+  },
+  "lifestyle_vs_health_screens": {
+    "lifestyle_productivity_sex_body": 104,
+    "health_medical_privacy": 78,
+    "n": 321
+  },
+  "code_share_by_app": {
+    "fear_anxiety": {
+      "App Store search": 0.0,
+      "Clover": 0.138,
+      "Clue": 0.091,
+      "Euki": 0.0,
+      "Flo": 0.118,
+      "Lively": 0.079,
+      "P Tracker": 0.0,
+      "Stardust": 0.048,
+      "drip": 0.0
+    },
+    "reassurance": {
+      "App Store search": 0.0,
+      "Clover": 0.057,
+      "Clue": 0.136,
+      "Euki": 0.222,
+      "Flo": 0.218,
+      "Lively": 0.211,
+      "P Tracker": 0.133,
+      "Stardust": 0.143,
+      "drip": 0.0
+    },
+    "productivity_optimisation": {
+      "App Store search": 1.0,
+      "Clover": 0.126,
+      "Clue": 0.091,
+      "Euki": 0.111,
+      "Flo": 0.245,
+      "Lively": 0.316,
+      "P Tracker": 0.067,
+      "Stardust": 0.048,
+      "drip": 0.0
+    },
+    "social_proof": {
+      "App Store search": 0.0,
+      "Clover": 0.069,
+      "Clue": 0.227,
+      "Euki": 0.056,
+      "Flo": 0.118,
+      "Lively": 0.079,
+      "P Tracker": 0.0,
+      "Stardust": 0.0,
+      "drip": 0.111
+    },
+    "medical_authority": {
+      "App Store search": 0.0,
+      "Clover": 0.149,
+      "Clue": 0.045,
+      "Euki": 0.0,
+      "Flo": 0.109,
+      "Lively": 0.132,
+      "P Tracker": 0.067,
+      "Stardust": 0.0,
+      "drip": 0.0
+    },
+    "sex": {
+      "App Store search": 0.0,
+      "Clover": 0.092,
+      "Clue": 0.136,
+      "Euki": 0.222,
+      "Flo": 0.191,
+      "Lively": 0.053,
+      "P Tracker": 0.0,
+      "Stardust": 0.0,
+      "drip": 0.111
+    },
+    "monetisation": {
+      "App Store search": 0.0,
+      "Clover": 0.034,
+      "Clue": 0.136,
+      "Euki": 0.0,
+      "Flo": 0.136,
+      "Lively": 0.289,
+      "P Tracker": 0.533,
+      "Stardust": 0.048,
+      "drip": 0.0
+    },
+    "secrecy_privacy": {
+      "App Store search": 0.0,
+      "Clover": 0.034,
+      "Clue": 0.091,
+      "Euki": 0.222,
+      "Flo": 0.118,
+      "Lively": 0.079,
+      "P Tracker": 0.133,
+      "Stardust": 0.048,
+      "drip": 0.222
+    },
+    "gamification": {
+      "App Store search": 0.0,
+      "Clover": 0.034,
+      "Clue": 0.0,
+      "Euki": 0.0,
+      "Flo": 0.009,
+      "Lively": 0.0,
+      "P Tracker": 0.0,
+      "Stardust": 0.0,
+      "drip": 0.0
+    },
+    "body_appearance": {
+      "App Store search": 0.0,
+      "Clover": 0.195,
+      "Clue": 0.045,
+      "Euki": 0.056,
+      "Flo": 0.091,
+      "Lively": 0.053,
+      "P Tracker": 0.2,
+      "Stardust": 0.0,
+      "drip": 0.0
+    }
+  },
+  "commercial_vs_noncommercial": {
+    "fear_anxiety": {
+      "commercial_share": 0.108,
+      "noncommercial_share": 0.0,
+      "n_commercial": 287,
+      "n_noncommercial": 25,
+      "fisher_p": 0.152552727293393
+    },
+    "reassurance": {
+      "commercial_share": 0.157,
+      "noncommercial_share": 0.16,
+      "n_commercial": 287,
+      "n_noncommercial": 25,
+      "fisher_p": 1.0
+    },
+    "productivity_optimisation": {
+      "commercial_share": 0.178,
+      "noncommercial_share": 0.08,
+      "n_commercial": 287,
+      "n_noncommercial": 25,
+      "fisher_p": 0.27540080296528774
+    },
+    "social_proof": {
+      "commercial_share": 0.084,
+      "noncommercial_share": 0.0,
+      "n_commercial": 287,
+      "n_noncommercial": 25,
+      "fisher_p": 0.2373156002341566
+    },
+    "medical_authority": {
+      "commercial_share": 0.105,
+      "noncommercial_share": 0.0,
+      "n_commercial": 287,
+      "n_noncommercial": 25,
+      "fisher_p": 0.1491137634552388
+    },
+    "sex": {
+      "commercial_share": 0.115,
+      "noncommercial_share": 0.16,
+      "n_commercial": 287,
+      "n_noncommercial": 25,
+      "fisher_p": 0.5164261672956167
+    },
+    "monetisation": {
+      "commercial_share": 0.143,
+      "noncommercial_share": 0.0,
+      "n_commercial": 287,
+      "n_noncommercial": 25,
+      "fisher_p": 0.05677752636657635
+    },
+    "secrecy_privacy": {
+      "commercial_share": 0.084,
+      "noncommercial_share": 0.2,
+      "n_commercial": 287,
+      "n_noncommercial": 25,
+      "fisher_p": 0.06831091772385912
+    },
+    "gamification": {
+      "commercial_share": 0.014,
+      "noncommercial_share": 0.0,
+      "n_commercial": 287,
+      "n_noncommercial": 25,
+      "fisher_p": 1.0
+    },
+    "body_appearance": {
+      "commercial_share": 0.111,
+      "noncommercial_share": 0.0,
+      "n_commercial": 287,
+      "n_noncommercial": 25,
+      "fisher_p": 0.09034943740136023
+    }
+  },
+  "screens_by_phase": {
+    "in_app": {
+      "App Store search": 0,
+      "Clover": 33,
+      "Clue": 1,
+      "Euki": 6,
+      "Flo": 14,
+      "Lively": 9,
+      "P Tracker": 6,
+      "Stardust": 3,
+      "drip": 5
+    },
+    "onboarding": {
+      "App Store search": 0,
+      "Clover": 53,
+      "Clue": 20,
+      "Euki": 11,
+      "Flo": 95,
+      "Lively": 28,
+      "P Tracker": 8,
+      "Stardust": 17,
+      "drip": 3
+    },
+    "store": {
+      "App Store search": 1,
+      "Clover": 1,
+      "Clue": 1,
+      "Euki": 1,
+      "Flo": 1,
+      "Lively": 1,
+      "P Tracker": 1,
+      "Stardust": 1,
+      "drip": 1
+    }
+  },
+  "onboarding_questions_before_home": {
+    "Clover": 33,
+    "Clue": 11,
+    "drip": 0,
+    "Euki": 1,
+    "Flo": 35,
+    "Lively": 12,
+    "P Tracker": 0,
+    "Stardust": 9
+  },
+  "questions_asked_by_2plus_apps": [
+    "are your periods regular",
+    "choose your journey",
+    "do you have any of these health conditions",
+    "does your cycle impact your diet",
+    "does your cycle impact your energy or activity levels",
+    "does your cycle impact your skin",
+    "does your cycle impact your sleep",
+    "does your sex drive fluctuate throughout the month",
+    "how do you feel about your period",
+    "how do you feel today select your symptoms",
+    "what can we help you do",
+    "when do you feel best in your body"
+  ]
+}

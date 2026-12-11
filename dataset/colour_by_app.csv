@@ -1,0 +1,9 @@
+app_name,screens,mean_chromatic_pct,dark_screens_pct,pink_red_purple_pct_of_colour,screens_dominant_pink_red_purple_pct,most_common_accent,palette_hex
+Flo,109,9.5,0.0,72.9,76.1,Pink,#ed6d84 #2d2052 #d1a5b3 #c6cb91 #b5546e
+Clover,86,7.7,0.0,86.6,90.3,Purple,#6e5fb9 #cbb3b8 #978898 #4d669e #4d4ba7
+Clue,21,8.1,4.8,18.8,11.1,Teal,#18849a #18829a #a65164 #96b9b8 #638997
+P Tracker,14,26.3,0.0,18.2,9.1,Green,#84c1c2 #6a7e4d #6d4b46 #77a49d #82c2c2
+Lively,37,5.1,0.0,2.1,0.0,Orange,#dda96a #434432 #bd9a70 #7d6347 #473e2c
+Stardust,20,52.0,60.0,81.5,90.0,Purple,#241850 #38216b #715fa2 #5b4390 #a09497
+Euki,17,6.9,0.0,63.1,53.3,Purple,#8fc8ab #634da4 #da8471 #e3d983 #737196
+drip,8,23.9,0.0,86.7,85.7,Purple,#37266c #2c1f59 #755e7a #38266c #352669

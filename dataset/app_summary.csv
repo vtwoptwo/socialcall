@@ -1,0 +1,9 @@
+app,model,coverage,screens,in_app_screens,words_shown,questions,questions_before_first_monetisation,first_monetisation_screen,monetisation_screens,permission_requests,account_required,store_data_used_to_track_you,store_health_linked_to_you,data_categories_asked,skipped_or_declined
+Stardust,commercial,full onboarding,17,3,526,9,9,15.0,3,0,yes,Purchases; Identifiers; Usage Data,no,3,3
+Flo,commercial,full onboarding,95,14,3177,35,35,85.0,6,4,no,Purchases; Location; Identifiers; Usage Data,yes,12,10
+Clue,commercial,full onboarding,20,1,1190,11,10,18.0,1,0,yes,Identifiers,yes,6,3
+Clover,commercial,full onboarding,53,33,1700,33,33,,0,1,no,Purchases; Location; Identifiers; Usage Data,yes,12,8
+P Tracker,commercial,full onboarding,8,6,483,0,0,7.0,1,0,no,Identifiers; Usage Data,yes,0,1
+Lively,commercial,full onboarding,28,9,1075,12,12,23.0,1,1,no,Identifiers,no,7,1
+drip,non-commercial,full onboarding,3,5,147,0,0,,0,1,no,(none),no,0,1
+Euki,non-commercial,full onboarding,11,6,464,1,1,,0,0,no,(none),no,0,0
