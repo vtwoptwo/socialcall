@@ -245,8 +245,27 @@
   <section id="icon">
     <div class="container">
       <p class="sec-num">5</p>
-      <h2>An icon for period products</h2>
-      <p class="lead">The wheel is derived from a Roman floor mosaic at the Villa Romana del Casale in Sicily, depicting a group of people engaging in sports. On a map it indicates what a building provides.</p>
+      <div class="icon-head">
+        <div>
+          <h2>An icon for period products</h2>
+          <p class="lead">The wheel is derived from a Roman floor mosaic at the Villa Romana del Casale in Sicily, depicting a group of people engaging in sports. On a map it indicates what a building provides.</p>
+          <p>Google Maps records amenities such as wheelchair access and gender-neutral toilets, but has no attribute for period products. Because Google Maps is closed source, the attribute cannot be contributed directly; the request on the right is drafted for the Google Maps Platform Issue Tracker. The wheel is proposed as its neutral icon, naming the provision rather than the person.</p>
+        </div>
+        <aside class="proposal" aria-label="Feature request to Google Maps">
+          <p class="kicker">Feature request &middot; Google Maps</p>
+          <h3>A &ldquo;Period products&rdquo; amenity attribute for places</h3>
+          <p><strong>Summary.</strong> Record whether free period products (pads, tampons) and a sanitary bin are available in a venue's toilets.</p>
+          <ul>
+            <li>An attribute under Amenities with three values: <em>Free products available</em>, <em>Limited</em>, <em>Not available</em>, and a separate <em>Sanitary bin</em> attribute.</li>
+            <li>Contributions through the existing &ldquo;Suggest an edit&rdquo; and &ldquo;Know this place?&rdquo; questions.</li>
+            <li>Exposure through the Places API, so that other services can read it.</li>
+            <li>A neutral icon that names the provision, not the person.</li>
+          </ul>
+          <p><strong>Precedent.</strong> OpenStreetMap approved the equivalent tag <code>toilets:menstrual_products</code> (<code>yes</code>, <code>limited</code>, <code>no</code>) in January 2024, from which the attribute could be seeded.</p>
+          <p><strong>Privacy.</strong> The attribute describes a place, never a user.</p>
+          <p class="status">Drafted; not yet submitted.</p>
+        </aside>
+      </div>
       <figure>
         <img src="static/images/wheel_icons.png" loading="lazy" alt="Sheet of wheel icons: a six-petal wheel in a ring, as a filled green marker for products here and an outlined orange marker for something missing, at several map sizes and placed on a sample map.">
         <figcaption><b>The wheel icon.</b> Filled green: products here. Outlined orange: something missing. The two differ in shape as well as colour.</figcaption>
