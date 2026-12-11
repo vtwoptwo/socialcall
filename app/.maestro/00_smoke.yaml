@@ -1,0 +1,7 @@
+appId: host.exp.Exponent
+---
+- openLink: exp://127.0.0.1:8081/--/map?demo=1&nolocation=1
+- extendedWaitUntil:
+    visible: "Search a place"
+    timeout: 60000
+- takeScreenshot: .maestro/out/00_map

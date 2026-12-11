@@ -1,0 +1,31 @@
+appId: host.exp.Exponent
+name: Friends on the map open their page; strangers stay anonymous
+---
+- runFlow:
+    when: { visible: "Don.t Allow" }
+    commands:
+      - tapOn: "Don.t Allow"
+- stopApp
+- openLink: exp://127.0.0.1:8081/--/home?demo=1&nolocation=1
+- extendedWaitUntil: { visible: "Reviews", timeout: 90000 }
+- runFlow:
+    when: { visible: "Don.t Allow" }
+    commands:
+      - tapOn: "Don.t Allow"
+- openLink: exp://127.0.0.1:8081/--/map?panel=people
+- extendedWaitUntil: { visible: "people nearby could help", timeout: 30000 }
+- takeScreenshot: out/02_people_panel
+- scrollUntilVisible: { element: { id: "row-Maya" }, direction: DOWN }
+- tapOn: { id: "row-Maya" }
+- extendedWaitUntil: { visible: "Message Maya", timeout: 10000 }
+- assertVisible: ".*away · about .* min walk"
+- takeScreenshot: out/02_friend_maya
+- tapOn: "Message Maya"
+- extendedWaitUntil: { visible: { id: "chat-input" }, timeout: 10000 }
+- tapOn: { id: "chat-input" }
+- inputText: "Are you still at the WGB?"
+- tapOn: { id: "send" }
+- extendedWaitUntil: { visible: "Are you still at the WGB?", timeout: 5000 }
+- extendedWaitUntil: { visible: "Maya", timeout: 5000 }
+- hideKeyboard
+- takeScreenshot: out/02_chat_maya

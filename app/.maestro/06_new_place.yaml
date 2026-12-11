@@ -1,0 +1,36 @@
+appId: host.exp.Exponent
+name: Adding a place that isn't listed, then reviewing it
+---
+- runFlow:
+    when: { visible: "Don.t Allow" }
+    commands:
+      - tapOn: "Don.t Allow"
+- stopApp
+- openLink: exp://127.0.0.1:8081/--/home?demo=1&nolocation=1
+- extendedWaitUntil: { visible: "Reviews", timeout: 90000 }
+- runFlow:
+    when: { visible: "Don.t Allow" }
+    commands:
+      - tapOn: "Don.t Allow"
+# Expo Go puts its developer menu over the top-right corner in the simulator,
+# so open the screen by link here; the + button is checked on the phone.
+- openLink: exp://127.0.0.1:8081/--/place/new
+- extendedWaitUntil: { visible: "New place", timeout: 10000 }
+- tapOn: { id: "place-name" }
+- eraseText: 120
+- inputText: "Alison Richard Building toilets"
+- hideKeyboard
+- tapOn: "Toilets"
+- takeScreenshot: out/06_new_place
+- tapOn: "Add and review it"
+- extendedWaitUntil: { visible: "What did you find\\?", timeout: 15000 }
+- tapOn: { text: "No", index: 0 }
+- tapOn: "Post review"
+- extendedWaitUntil: { visible: "Posted. Thank you.", timeout: 10000 }
+- tapOn: "Done"
+- openLink: exp://127.0.0.1:8081/--/map
+- tapOn: "Search a place"
+- inputText: "Alison"
+- extendedWaitUntil: { visible: "Alison Richard Building toilets.*", timeout: 10000 }
+- hideKeyboard
+- takeScreenshot: out/06_new_place_on_map

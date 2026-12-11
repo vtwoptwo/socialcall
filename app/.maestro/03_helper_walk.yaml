@@ -1,0 +1,21 @@
+appId: host.exp.Exponent
+name: Answering Maya's call; she walks over from the Ray Dolby Centre
+---
+- runFlow:
+    when: { visible: "Don.t Allow" }
+    commands:
+      - tapOn: "Don.t Allow"
+- stopApp
+- openLink: exp://127.0.0.1:8081/--/home?demo=1&nolocation=1&reset=1
+- extendedWaitUntil: { visible: "Reviews", timeout: 90000 }
+- runFlow:
+    when: { visible: "Don.t Allow" }
+    commands:
+      - tapOn: "Don.t Allow"
+- extendedWaitUntil: { visible: "Maya needs a pad", timeout: 30000 }
+- tapOn: { text: "I have it", rightOf: "Maya needs a pad" }
+- extendedWaitUntil: { visible: "Maya is .* away", timeout: 15000 }
+- takeScreenshot: out/03_helper_walk_start
+- extendedWaitUntil: { visible: "Maya is here", timeout: 70000 }
+- takeScreenshot: out/03_helper_walk_here
+- tapOn: "Done"

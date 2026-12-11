@@ -1,0 +1,24 @@
+appId: host.exp.Exponent
+name: The call button on every tab opens "What do you need?" and a call gets answered
+---
+- runFlow:
+    when: { visible: "Don.t Allow" }
+    commands:
+      - tapOn: "Don.t Allow"
+- stopApp
+- openLink: exp://127.0.0.1:8081/--/home?demo=1&nolocation=1&reset=1
+- extendedWaitUntil: { visible: "Reviews", timeout: 90000 }
+- runFlow:
+    when: { visible: "Don.t Allow" }
+    commands:
+      - tapOn: "Don.t Allow"
+- openLink: exp://127.0.0.1:8081/--/circle
+- extendedWaitUntil: { visible: "Your circle", timeout: 30000 }
+- tapOn: "Call for something"
+- extendedWaitUntil: { visible: "What do you need\\?", timeout: 10000 }
+- takeScreenshot: out/04_call_compose
+- tapOn: "Tampon"
+- tapOn: "Send a call"
+- extendedWaitUntil: { visible: "Walk to Priya.*", timeout: 15000 }
+- takeScreenshot: out/04_call_walk_to_priya
+- tapOn: "Got it, end the call"

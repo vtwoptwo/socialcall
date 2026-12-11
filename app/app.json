@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "SocialCall",
+    "slug": "socialcall",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "io.github.vtwoptwo.socialcall"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#F2F5F0",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "SocialCall uses your location only to show nearby places. It is never sent with a report."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "SocialCall uses the camera so you can photograph what a place provides, like a dispenser or a bin. Never photograph people.",
+          "photosPermission": false,
+          "microphonePermission": false
+        }
+      ]
+    ],
+    "scheme": "socialcall",
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

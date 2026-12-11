@@ -1,0 +1,11 @@
+node_modules/
+.expo/
+dist/
+ios/
+android/
+server/socialcall.db*
+*.log
+app/.env
+
+# test run output
+app/.maestro/out/

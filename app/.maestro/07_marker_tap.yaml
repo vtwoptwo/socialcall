@@ -1,0 +1,14 @@
+appId: host.exp.Exponent
+name: Tapping a friend's marker on the map opens their page
+---
+- runFlow:
+    when: { visible: "Don.t Allow" }
+    commands:
+      - tapOn: "Don.t Allow"
+- stopApp
+- openLink: exp://127.0.0.1:8081/--/home?demo=1&nolocation=1
+- extendedWaitUntil: { visible: "Reviews", timeout: 90000 }
+- openLink: exp://127.0.0.1:8081/--/map?panel=people
+- extendedWaitUntil: { visible: "people nearby could help", timeout: 30000 }
+- tapOn: { id: "friend-Lena" }
+- extendedWaitUntil: { visible: "Message Lena", timeout: 10000 }

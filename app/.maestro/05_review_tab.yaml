@@ -1,0 +1,42 @@
+appId: host.exp.Exponent
+name: The + tab goes camera, then place, then review
+---
+- runFlow:
+    when: { visible: "Don.t Allow" }
+    commands:
+      - tapOn: "Don.t Allow"
+- stopApp
+- openLink: exp://127.0.0.1:8081/--/home?demo=1&nolocation=1&reset=1
+- extendedWaitUntil: { visible: "Reviews", timeout: 90000 }
+- runFlow:
+    when: { visible: "Don.t Allow" }
+    commands:
+      - tapOn: "Don.t Allow"
+- extendedWaitUntil: { visible: "Reviews", timeout: 30000 }
+- tapOn: "Review"
+- extendedWaitUntil: { visible: "Review a place", timeout: 15000 }
+- runFlow:
+    when: { visible: "Don.t Allow" }
+    commands:
+      - tapOn: "Don.t Allow"
+- takeScreenshot: out/05_review_tab
+- tapOn: "Skip the photo"
+- extendedWaitUntil: { visible: "Where is this\\?", timeout: 5000 }
+- takeScreenshot: out/05_where_is_this
+- tapOn: "William Gates Building.*"
+- extendedWaitUntil: { visible: "What did you find\\?", timeout: 15000 }
+- tapOn: { text: "Yes", index: 0 }
+- tapOn: { text: "No", index: 1 }
+- tapOn: { id: "add-other" }
+- inputText: "Soap"
+- hideKeyboard
+- tapOn: { text: "Yes", index: 4 }
+- takeScreenshot: out/05_review_form
+- tapOn: "Post review"
+- extendedWaitUntil: { visible: "Posted. Thank you.", timeout: 10000 }
+- takeScreenshot: out/05_posted
+- assertVisible: "Also add to OpenStreetMap"
+- tapOn: "Done"
+- openLink: exp://127.0.0.1:8081/--/place/5
+- extendedWaitUntil: { visible: "Soap", timeout: 10000 }
+- takeScreenshot: out/05_place_with_soap
