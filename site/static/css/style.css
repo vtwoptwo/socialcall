@@ -236,3 +236,13 @@ img.logo { animation: wheel-in 1.2s cubic-bezier(0.2, 0.8, 0.2, 1) both, wheel-t
 .iphone .sb span { display: flex; gap: 4px; align-items: center; }
 .iphone .sb svg { display: block; fill: currentColor; }
 .phone figcaption { margin-top: 18px; }
+
+/* Theoretical framework: three pencil portraits in a row. */
+.thinkers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px; margin-top: 28px; }
+.thinker { margin: 0; text-align: center; }
+.thinker img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center top; border-radius: 16px; background: #fff; }
+.thinker h3 { margin: 18px 0 4px; }
+.thinker .works { font-size: 0.9em; color: var(--grey); margin: 0 0 10px; }
+.thinker figcaption p { text-align: left; max-width: none; }
+.thinker figcaption .works { text-align: center; }
+@media (max-width: 760px) { .thinkers { grid-template-columns: 1fr; max-width: 420px; margin-left: auto; margin-right: auto; } }
